@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>버터플라이 킹 - 레트로 접영 게임</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/galmuri@2/dist/galmuri.css">
+<style>
+  html, body { margin: 0; height: 100%; background: #0b0b1e; color: #f4f4e8;
+    font-family: Galmuri11, "Malgun Gothic", monospace; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px;
+    touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+  #wrap { width: min(96vw, 960px, 142vh); aspect-ratio: 16 / 9; border: 4px solid #f4f4e8;
+    box-shadow: 0 0 0 4px #0b0b1e, 0 0 0 8px #e4434b; }
+  canvas { width: 100%; height: 100%; display: block; image-rendering: pixelated; }
+  #stroke { font: inherit; font-size: 20px; padding: 14px 56px; margin-top: 8px; color: #0b0b1e;
+    background: #ffd23f; border: 0; border-bottom: 6px solid #b8860b; cursor: pointer; touch-action: none; }
+  #stroke:active { border-bottom-width: 2px; transform: translateY(4px); }
+  p { margin: 0; font-size: 12px; opacity: .7; text-align: center; }
+</style>
+</head>
+<body>
+  <div id="wrap"><canvas id="screen" width="384" height="216"></canvas></div>
+  <button id="stroke" type="button">접영! (SPACE)</button>
+  <p>SPACE 연타: 헤엄치기 · ←/→: 종목 선택 · M: 음악·소리 끄기/켜기 · ESC: 처음으로</p>
+  <script src="music.js"></script>
+  <script src="game.js"></script>
+  <script src="ceremony.js"></script>
+</body>
+</html>
